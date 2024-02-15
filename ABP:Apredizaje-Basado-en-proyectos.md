@@ -1,9 +1,11 @@
 *Fase 1: 
 Mi equipo de trabajo : 
 
-Davinson retrepo rojas
-juan david perez  
-Danna velentina muñeton
+Davison retrepo rojas
+
+juan David Pérez 
+ 
+Danna valentina Muñetón
  Propuestas:
 1
 
