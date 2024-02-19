@@ -9,11 +9,15 @@ los cuatro a cuerdos
 
 
 
-*06-02-2024*
+*05-02-2024*
 Escriba lo que leyó
-:se dice que el infierno es un lugar donde sufres el fuego te quema pero cuando sentimos sentimientos de odio, venganza, cólera y mucho más
+:se dice que el infierno es un lugar donde sufres el fuego te quema pero cuando sentimos sentimientos de odio, venganza, cólera y mucho más porque esos sentimientos te queman y creas tu propio infierno
 
 *12-02-2024*
 Escriba lo que leyó
-:  
+:Que las palabras son como magia y se puede convertir en magia negra o blanca y le puedes lanzar hechizos con mucho odio
+
+*19-02-2024*
+Escriba lo que leyó
+:Que no te tomes personal las opiniones de los demás personales ya que solo están proyectando sus inseguridades en ti
 
