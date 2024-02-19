@@ -10,9 +10,8 @@ los cuatro a cuerdos
 
 
 *06-02-2024*
-
 Escriba lo que leyó
-:
+:se dice que el infierno es un lugar donde sufres el fuego te quema pero cuando sentimos sentimientos de odio, venganza, cólera y mucho más
 
 *12-02-2024*
 Escriba lo que leyó
