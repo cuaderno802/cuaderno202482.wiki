@@ -21,3 +21,5 @@ Escriba lo que leyó
 Escriba lo que leyó
 :Que no te tomes personal las opiniones de los demás personales ya que solo están proyectando sus inseguridades en ti
 
+*26-02-2024*
+
