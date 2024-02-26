@@ -22,4 +22,5 @@ Escriba lo que leyó
 :Que no te tomes personal las opiniones de los demás personales ya que solo están proyectando sus inseguridades en ti
 
 *26-02-2024*
-
+Escriba lo que leyó
+:si dejas de hacer suposiciones tus relaciones podrían mejorar ya que no desconfiad de ellas y le demuestras que confías en ella 
